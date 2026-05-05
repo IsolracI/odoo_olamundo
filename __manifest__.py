@@ -23,10 +23,10 @@
 
     # always loaded
     'data': [
-        'security/ir.model.access.csv',
-        'views/menu.xml',
         'views/olamundo.xml',
         'views/templates.xml',
+        'views/menu.xml',
+        'security/ir.model.access.csv',
     ],
     # only loaded in demonstration mode
     'demo': [
